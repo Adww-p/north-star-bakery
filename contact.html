@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Contact | North Star Bakery</title>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="True" src="app.js"></script></head>
+<body>
+<header>
+<p class="brand">North Star Bakery</p>
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="about.html">About</a></li>
+<li><a aria-current="page" href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<h1>Contact and preorder requests</h1>
+<div class="section-layout contact"><section>
+<h2>Visit our bakery</h2>
+<p>123 Main Street, Montgomery, Alabama (sample location).</p>
+<p>Monday–Friday: 7 AM–5 PM; Saturday: 8 AM–3 PM; Sunday: Closed.</p>
+</section><section>
+<h2>Send a request</h2>
+<p>Required fields are marked (required). This practice form
+         validates entries but does not send or confirm orders.</p>
+<form action="contact.html" id="request-form" method="post"><p id="restored" role="status"></p>
+<fieldset>
+<legend>Contact information</legend>
+<p><label for="name">Name (required)</label>
+<input aria-describedby="name-error" id="name" name="name" required="" type="text"/><span aria-live="polite" class="field-error" id="name-error"></span></p>
+<p><label for="email">Email (required)</label>
+<input aria-describedby="email-error" id="email" name="email" required="" type="email"/><span aria-live="polite" class="field-error" id="email-error"></span></p>
+</fieldset>
+<fieldset>
+<legend>Request details</legend>
+<p><label for="type">Request type (required)</label>
+<select aria-describedby="type-error" id="type" name="type" required="">
+<option value="">Choose a request type</option>
+<option value="preorder">Preorder</option>
+<option value="question">General question</option>
+</select><span aria-live="polite" class="field-error" id="type-error"></span></p>
+<p><label for="pickup">Pickup date (for preorders)</label>
+<input aria-describedby="pickup-error" id="pickup" name="pickup" type="date"/><span aria-live="polite" class="field-error" id="pickup-error"></span></p>
+<p><label for="details">Item details or question (required)</label>
+<textarea aria-describedby="details-error" id="details" name="details" required="" rows="4"></textarea><span aria-live="polite" class="field-error" id="details-error"></span></p>
+<p><label for="allergies">Allergy notes (optional)</label>
+<textarea id="allergies" name="allergies" rows="3"></textarea></p>
+</fieldset>
+<button type="submit">Submit practice request</button>
+<p id="form-status" role="status"></p></form>
+</section></div>
+</main>
+<footer>
+<p>© 2026 North Star Bakery</p>
+</footer>
+</body>
+</html>
